@@ -1,0 +1,68 @@
+body {
+    background-color: #111827;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+/* LeBron Easter Egg Styles */
+#lebron-flash {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 9999;
+}
+#lebron-flash img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#lebron-flash.show {
+    display: flex;
+}
+#room-image {
+    cursor: pointer;
+    display: block;
+    margin: 1rem auto;
+    border: 2px solid #4b5563;
+    border-radius: 0.5rem;
+}
+#room-title{
+    text-align: center;
+    font-size: 2.5rem;
+    letter-spacing: 0.1em;
+}
+h2 {
+    margin-top: 2.5rem;
+    border-bottom: 1px solid #4b5563;
+    padding-bottom: 0.25rem;
+}
+.clue {
+    font-style: italic;
+}
+.clue:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+#locked-objects {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+#locked-objects th, #locked-objects td {
+    border: 1px solid #4b5563;
+    padding: 0.5rem;
+}
+#timer-box {
+    background-color: #b91c1c;
+    color: #fbbf24;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    margin-top: 1.5rem;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>My Escape Room</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!-- LeBron Easter Egg -->
+        <div id="lebron-flash">
+            <img src="Lebron.jpg" alt="LeBron James">
+        </div>
+        <audio id="lebron-sound">
+            <source src="You are my sunshine.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <div id="timer-box">
+            You have 20 minutes before the school alarm system activates. Hurry!
+        </div>
+        <h1 id="room-title">My Escape Room</h1>
+        <p>Welcome, Work Through Puzzles To Escape.</p>
+        <h2>Story so far</h2>
+        <p>You wake up in an empty class room after hours. Something feels wrong.</p>
+        <h2>Your Objective</h2>
+        <p>Search the room, gather clues, and escape before the time runs out.</p>
+        <ol>
+            <li>Check The Desk</li>
+            <li>Examine Whiteboard</li>
+            <li>Search The Bookshelf</li>
+            <li>Decode The Hidden Message</li>
+        </ol>
+        <h2>Room Image</h2>
+        <img id="room-image" src="Design Logo Escape.png" alt="The classroom where the escape room begins" width="300">
+        <h2>Possible Clues</h2>
+        <ul>
+            <li class="clue">A note under the Desk</li>
+            <li class="clue">Numbers on the board</li>
+            <li class="clue">A locked drawer</li>
+            <li class="clue">A poster with circled letters</li>
+        </ul>
+        <p id="secret-message" style="display:none; font-weight: bold;">
+            The number on the whiteboard might be backwards...
+        </p>
+        <h2>Locked Objects</h2>
+        <table id="locked-objects">
+            <thead>
+                <tr>
+                    <th>Objective</th>
+                    <th>Status</th>
+                    <th>Hint</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Door</td>
+                    <td>Locked</td>
+                    <td>Needs A 4-Digit Code</td>
+                </tr>
+                <tr>
+                    <td>Desk Drawer</td>
+                    <td>Jammed</td>
+                    <td>Might Open With Leverage</td>
+                </tr>
+                <tr>
+                    <td>Cabinet</td>
+                    <td>Locked</td>
+                    <td>Key Could Be Hidden Nearby</td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>Door Lock</h2>
+        <input type="text" id="door-code" placeholder="Enter 4-digit code">
+        <button id="submit-code">Unlock</button>
+        <p id="code-result"></p>
+        <script src="script.js"></script>
+    </body>
+</html>
